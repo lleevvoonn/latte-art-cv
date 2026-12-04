@@ -1,0 +1,31 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS files
+.DS_Store
+
+# Dataset files (keep the folders, ignore their contents)
+data/raw/*
+data/processed/*
+data/annotations/*
+data/splits/*
+
+# Keep placeholder files
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/annotations/.gitkeep
+!data/splits/.gitkeep
+
+# YOLO training outputs
+runs/
+
+# Model weights
+*.pt
+*.onnx
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
