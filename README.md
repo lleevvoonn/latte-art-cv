@@ -6,7 +6,7 @@ The project implements a convolutional neural network based on **MobileNetV2**, 
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 Latte art is a technique of creating artistic patterns on the surface of espresso-based coffee drinks by pouring steamed milk into espresso.
 
@@ -17,7 +17,7 @@ The objective of this project is to develop an image classification system capab
 
 The project explores image preprocessing, dataset analysis, transfer learning, model fine-tuning, and performance evaluation.
 
-## 🎯 Objectives
+## Objectives
 
 - Build an image classification pipeline using TensorFlow and Keras.
 - Analyze and visualize the image dataset.
@@ -27,7 +27,7 @@ The project explores image preprocessing, dataset analysis, transfer learning, m
 - Evaluate the model using accuracy, precision, recall, F1-score, and a confusion matrix.
 - Develop a system capable of predicting latte art classes from individual images.
 
-## 🧠 Model Architecture
+## Model Architecture
 
 The project uses **MobileNetV2**, a lightweight convolutional neural network originally pretrained on the ImageNet dataset.
 
@@ -83,7 +83,7 @@ The training process used:
 - Learning rate reduction on plateau.
 - Model checkpointing.
 
-## 📊 Dataset
+## Dataset
 
 The dataset contains two classes:
 
@@ -143,7 +143,7 @@ However, some Rosetta images are incorrectly classified as Heart. This suggests 
 
 The relatively small dataset also means that the reported test accuracy should be interpreted cautiously. Further evaluation on a larger and more diverse dataset would help assess generalization.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - **Python** – Main programming language.
 - **TensorFlow / Keras** – Deep learning framework.
@@ -154,7 +154,7 @@ The relatively small dataset also means that the reported test accuracy should b
 - **Scikit-learn** – Model evaluation and classification metrics.
 - **Pillow (PIL)** – Image processing.
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 latte-art-cv/
